@@ -5,11 +5,10 @@
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)    
 
  
-*Just Download and Install This One: radio-player_11.4.3_amd64.deb;    
-but radio-player_12.0.0_amd64.deb is much better with new functionality*  
+*Just Download and Install This One: radio-player_11.4.3_amd64.deb*  
 ![Internet Player](Internet_Player_v.11.4.3.png)    
 
-*Internet Stream Player - Variants 1 and 2*  
+*Internet Player - radio-player_12.0.0_amd64.deb*  
 ![Internet Player](Internet%20Player.png)  
 
 
