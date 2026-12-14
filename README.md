@@ -8,7 +8,7 @@
 *Just Download and Install This One: radio-player_11.4.3_amd64.deb*  
 ![Internet Player](Internet_Player_v.11.4.3.png)    
 
-*Internet Player - radio-player_12.0.0_amd64.deb*  
+*Internet Player - radio-player_12.6.143_amd64.deb*  
 ![Internet Player](Internet%20Player.png)  
 
 
