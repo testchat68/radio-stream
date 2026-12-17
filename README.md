@@ -5,11 +5,8 @@
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)    
 
  
-*Just Download and Install This One: radio-player_11.4.3_amd64.deb*  
-![Internet Player](Internet_Player_v.11.4.3.png)    
-
-*Internet Player - radio-player_12.6.143_amd64.deb*  
-![Internet Player](Internet%20Player.png)  
+*Just Download and Install This One: radio-player_12.6.143_amd64.deb*  
+![Internet Player](Internet_Player_v.12.6.143.png)    
 
 
 *EQ Internet Stream Player - Variants 3-4-5*  
